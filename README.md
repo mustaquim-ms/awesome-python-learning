@@ -120,6 +120,8 @@ A carefully curated, beginner-friendly, and fully free learning path to help you
 
 ---
 
+
+- 🤖 [LearnAI](https://www.uselearnai.com/blog/best-way-to-learn-python-for-beginners-2026) — AI-powered conversational tutor for learning Python; teaches through interactive dialogue, adapts to your pace, covers beginner to intermediate concepts
 ## 🤝 Contribute
 
 This roadmap is open for updates and improvements. Feel free to:
